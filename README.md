@@ -1,4 +1,4 @@
-# James Silveira Bastos
+# James Bastos
 
 **Dados & Automação** — transformo processos manuais em sistemas que trabalham sozinhos.
 
