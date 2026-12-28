@@ -22,6 +22,33 @@ Profissional de dados e automação com atuação desde 2023 em ambiente corpora
 - Análise e Desenvolvimento de Sistemas — Estácio (2024)
 - Aceleração Microsoft DP-900 — DIO (2026)
 
+## Certificados
+
+**Estácio**
+
+- [Diploma — Análise e Desenvolvimento de Sistemas](certificados/estacio-diploma-ads.pdf)
+- [Programação de Algoritmos Escaláveis](certificados/estacio-algoritmos-escalaveis.pdf)
+- [Programação para Dispositivos Móveis](certificados/estacio-dispositivos-moveis.pdf)
+- [Programação para Internet](certificados/estacio-programacao-internet.pdf)
+
+**Hashtag Treinamentos**
+
+- [Análise de Dados Impressionadora — 205h](certificados/hashtag-analise-de-dados.pdf)
+- [Especialização em Excel — Trilha Avançada](certificados/hashtag-especializacao-excel.pdf)
+- [Power BI Impressionador](certificados/hashtag-power-bi.pdf)
+- [VBA Impressionador — 87h](certificados/hashtag-vba.pdf)
+- [Algoritmos e Lógica de Programação](certificados/hashtag-algoritmos-logica.pdf)
+
+**DIO — Aceleração Microsoft DP-900 (2026)**
+
+- [Módulo Microsoft DP-900 Certification](https://www.dio.me/certificate/UESCDKL6)
+- [Workshop 1: Conceitos de Dados](https://www.dio.me/certificate/XH5YTZYP)
+- [Workshop 2: Dados Relacionais e Não Relacionais no Azure](https://www.dio.me/certificate/VICTVHAZ)
+- [Workshop 3: Cargas de Análise, do Fabric ao Power BI](https://www.dio.me/certificate/Q877RNGR)
+- [Workshop 4: Sua Primeira Certificação Microsoft](https://www.dio.me/certificate/ITK1GKJR)
+- [Questionário DP-900 Certification](https://www.dio.me/certificate/IE2MPGUZ)
+- [Boas-vindas à Aceleração](https://www.dio.me/certificate/IUXCNKPV)
+
 ## Agora
 
 Estou construindo uma plataforma própria de atendimento multicanal (WhatsApp, Instagram e Facebook) para pequenas empresas organizarem o atendimento da equipe em um único número — do produto ao código.
